@@ -1,6 +1,6 @@
 # 📱 Mobile Price Range Classification System
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Scikit-Learn](https://img.shields.io/badge/Library-Scikit--Learn-orange)
 ![Gradio](https://img.shields.io/badge/Frontend-Gradio-yellow)
 ![Status](https://img.shields.io/badge/Status-Live-success)
